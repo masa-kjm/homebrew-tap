@@ -1,30 +1,30 @@
 class Loadout < Formula
   desc "Local environment manager built around explicit desired state"
   homepage "https://github.com/masa-kjm/loadout"
-  version "0.10.4"
+  version "0.11.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/masa-kjm/loadout/releases/download/v0.10.4/loadout-v0.10.4-aarch64-apple-darwin.tar.gz"
-      sha256 "a8654a4205847c767ae34a88b3c3a534ad45183b6efff2660ac03ec3d9af39ce"
+      url "https://github.com/masa-kjm/loadout/releases/download/v0.11.0/loadout-v0.11.0-aarch64-apple-darwin.tar.gz"
+      sha256 "29485d59e11faac2697207a9a424aab8f0da0f29fadeadc7dc73731344579706"
     end
 
     on_intel do
-      url "https://github.com/masa-kjm/loadout/releases/download/v0.10.4/loadout-v0.10.4-x86_64-apple-darwin.tar.gz"
-      sha256 "33aa9680dca3c36cbe7f21a22244467b242399c602cbc02f9e161c238828d8f2"
+      url "https://github.com/masa-kjm/loadout/releases/download/v0.11.0/loadout-v0.11.0-x86_64-apple-darwin.tar.gz"
+      sha256 "3a41841fc5561a59823cc1753ddd95a5b8000ea0864882613f71b0ac019ecd27"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/masa-kjm/loadout/releases/download/v0.10.4/loadout-v0.10.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "46ba31ddacd6bd1cf4d85ab2333fe92c42ce52979aca33bc5bf95fbf639f6e18"
+      url "https://github.com/masa-kjm/loadout/releases/download/v0.11.0/loadout-v0.11.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "23dbe6e36c430eaf65f2a12b247ac8f92981f50be68e34eac687ec3419a0791b"
     end
 
     on_intel do
-      url "https://github.com/masa-kjm/loadout/releases/download/v0.10.4/loadout-v0.10.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3e5d291bd0abd3bde7ff31e6baed6f6be1c126c4f80f50252fea65213f722e9f"
+      url "https://github.com/masa-kjm/loadout/releases/download/v0.11.0/loadout-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ba0ebfcd005f01a7ebb41240f52e6ad5eb8c47d803a1d3aa376d47bbc1d3a605"
     end
   end
 
